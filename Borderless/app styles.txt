@@ -1,0 +1,143 @@
+RocketLeague.exe (windowed)
+0x14ca0000
+WS_BORDER                          ON
+WS_CHILD (WS_CHILDWINDOW)          OFF
+WS_CLIPCHILDREN                    OFF
+WS_CLIPSIBLINGS                    ON
+WS_DISABLED                        OFF
+WS_DLGFRAME                        ON
+WS_GROUP                           ON
+WS_HSCROLL                         OFF
+WS_ICONIC (WS_MINIMIZE)            OFF
+WS_MAXIMIZE                        OFF
+WS_MAXIMIZEBOX                     OFF
+WS_MINIMIZEBOX                     ON
+WS_OVERLAPPED (WS_TILED)           OFF
+WS_POPUP                           OFF
+WS_SIZEBOX (WS_THICKFRAME)         OFF
+WS_SYSMENU                         ON
+WS_TABSTOP                         OFF
+WS_VISIBLE                         ON
+WS_VSCROLL                         OFF
+0x40100
+WS_EX_ACCEPTFILES                  OFF
+WS_EX_APPWINDOW                    ON
+WS_EX_CLIENTEDGE                   OFF
+WS_EX_COMPOSITED                   OFF
+WS_EX_CONTEXTHELP                  OFF
+WS_EX_CONTROLPARENT                OFF
+WS_EX_DLGMODALFRAME                OFF
+WS_EX_LAYERED                      OFF
+WS_EX_LAYOUTRTL                    OFF
+WS_EX_LEFT                         OFF
+WS_EX_LEFTSCROLLBAR                OFF
+WS_EX_LTRREADING                   OFF
+WS_EX_MDICHILD                     OFF
+WS_EX_NOACTIVATE                   OFF
+WS_EX_NOINHERITLAYOUT              OFF
+WS_EX_NOPARENTNOTIFY               OFF
+WS_EX_NOREDIRECTIONBITMAP          OFF
+WS_EX_RIGHT                        OFF
+WS_EX_RIGHTSCROLLBAR               OFF
+WS_EX_RTLREADING                   OFF
+WS_EX_STATICEDGE                   OFF
+WS_EX_TOOLWINDOW                   OFF
+WS_EX_TOPMOST                      OFF
+WS_EX_TRANSPARENT                  OFF
+WS_EX_WINDOWEDGE                   ON
+
+RocketLeague.exe (borderless)
+0x94000000
+WS_BORDER                          OFF
+WS_CHILD (WS_CHILDWINDOW)          OFF
+WS_CLIPCHILDREN                    OFF
+WS_CLIPSIBLINGS                    ON
+WS_DISABLED                        OFF
+WS_DLGFRAME                        OFF
+WS_GROUP                           OFF
+WS_HSCROLL                         OFF
+WS_ICONIC (WS_MINIMIZE)            OFF
+WS_MAXIMIZE                        OFF
+WS_MAXIMIZEBOX                     OFF
+WS_MINIMIZEBOX                     OFF
+WS_OVERLAPPED (WS_TILED)           OFF
+WS_POPUP                           ON
+WS_SIZEBOX (WS_THICKFRAME)         OFF
+WS_SYSMENU                         OFF
+WS_TABSTOP                         OFF
+WS_VISIBLE                         ON
+WS_VSCROLL                         OFF
+0x40000
+WS_EX_ACCEPTFILES                  OFF
+WS_EX_APPWINDOW                    ON
+WS_EX_CLIENTEDGE                   OFF
+WS_EX_COMPOSITED                   OFF
+WS_EX_CONTEXTHELP                  OFF
+WS_EX_CONTROLPARENT                OFF
+WS_EX_DLGMODALFRAME                OFF
+WS_EX_LAYERED                      OFF
+WS_EX_LAYOUTRTL                    OFF
+WS_EX_LEFT                         OFF
+WS_EX_LEFTSCROLLBAR                OFF
+WS_EX_LTRREADING                   OFF
+WS_EX_MDICHILD                     OFF
+WS_EX_NOACTIVATE                   OFF
+WS_EX_NOINHERITLAYOUT              OFF
+WS_EX_NOPARENTNOTIFY               OFF
+WS_EX_NOREDIRECTIONBITMAP          OFF
+WS_EX_RIGHT                        OFF
+WS_EX_RIGHTSCROLLBAR               OFF
+WS_EX_RTLREADING                   OFF
+WS_EX_STATICEDGE                   OFF
+WS_EX_TOOLWINDOW                   OFF
+WS_EX_TOPMOST                      OFF
+WS_EX_TRANSPARENT                  OFF
+WS_EX_WINDOWEDGE                   OFF
+
+BlackOps.exe (windowed)
+0x14c80000
+WS_BORDER                          ON
+WS_CHILD (WS_CHILDWINDOW)          OFF
+WS_CLIPCHILDREN                    OFF
+WS_CLIPSIBLINGS                    ON
+WS_DISABLED                        OFF
+WS_DLGFRAME                        ON
+WS_GROUP                           OFF
+WS_HSCROLL                         OFF
+WS_ICONIC (WS_MINIMIZE)            OFF
+WS_MAXIMIZE                        OFF
+WS_MAXIMIZEBOX                     OFF
+WS_MINIMIZEBOX                     OFF
+WS_OVERLAPPED (WS_TILED)           OFF
+WS_POPUP                           OFF
+WS_SIZEBOX (WS_THICKFRAME)         OFF
+WS_SYSMENU                         ON
+WS_TABSTOP                         OFF
+WS_VISIBLE                         ON
+WS_VSCROLL                         OFF
+0x100
+WS_EX_ACCEPTFILES                  OFF
+WS_EX_APPWINDOW                    OFF
+WS_EX_CLIENTEDGE                   OFF
+WS_EX_COMPOSITED                   OFF
+WS_EX_CONTEXTHELP                  OFF
+WS_EX_CONTROLPARENT                OFF
+WS_EX_DLGMODALFRAME                OFF
+WS_EX_LAYERED                      OFF
+WS_EX_LAYOUTRTL                    OFF
+WS_EX_LEFT                         OFF
+WS_EX_LEFTSCROLLBAR                OFF
+WS_EX_LTRREADING                   OFF
+WS_EX_MDICHILD                     OFF
+WS_EX_NOACTIVATE                   OFF
+WS_EX_NOINHERITLAYOUT              OFF
+WS_EX_NOPARENTNOTIFY               OFF
+WS_EX_NOREDIRECTIONBITMAP          OFF
+WS_EX_RIGHT                        OFF
+WS_EX_RIGHTSCROLLBAR               OFF
+WS_EX_RTLREADING                   OFF
+WS_EX_STATICEDGE                   OFF
+WS_EX_TOOLWINDOW                   OFF
+WS_EX_TOPMOST                      OFF
+WS_EX_TRANSPARENT                  OFF
+WS_EX_WINDOWEDGE                   ON
